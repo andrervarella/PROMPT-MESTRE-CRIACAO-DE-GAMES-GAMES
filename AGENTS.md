@@ -16,5 +16,6 @@ Arquivo compartilhado por todos os agentes (Codex, Claude Code e outros). Manten
 - Ao parar: registre concluído, pendências, testes realmente executados, arquivos e próximo passo. Em revezamento (uma IA por vez), a IA com a vez atualiza ESTADO, HANDOFF e TAREFAS; em modo colaborativo (simultâneo), a executora escreve só `docs/handoff/T-xxx.md`. Só anuncie sincronização após commit/PR confirmado.
 - Evite sobrescrever commits de outros agentes: use branches e a regra anti-sobrescrita.
 - Vale o Contrato de Evidência (seção 0 do `PROMPT_MESTRE.md`).
+- **Lições aprendidas (erros que não se repetem):** antes de produzir e antes de entregar, conferir `modulos/LICOES_APRENDIDAS.md` (checklist §12) e o `docs/LICOES_DO_DONO.md` do jogo; toda correção do dono vira lição.
 - Skills externas são opcionais e exigem autorização para instalar: `modulos/SKILLS_EXTERNAS.md`.
 - Respostas e perguntas curtas; priorize produção verificável.

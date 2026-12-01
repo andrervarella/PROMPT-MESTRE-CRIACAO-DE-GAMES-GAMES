@@ -2,6 +2,15 @@
 
 Registra **mudanças aprovadas e publicadas** na metodologia universal. Não confundir com mudanças em jogos específicos.
 
+## [4.7] — 2026-12-01 (lições aprendidas; proposta por PR)
+
+**Motivo:** pedido do dono (01/12/2026): transformar os erros corrigidos na criação dos jogos em protocolo, para não repeti-los no mesmo jogo nem nos próximos. Evidência: `docs/40_LICOES_DO_DONO.md` (33 itens) e `docs/44_REVISAO_GERAL.md` (34 achados) do PROTOCOLO ZERO, mais o que os agentes aprenderam no processo (worktrees, testes, ferramentas de imagem).
+
+- Novo `modulos/LICOES_APRENDIDAS.md`: 64 lições em 11 temas (pensar antes, escala, imagens de IA, personagem/arma, história, combate/chefes, furtividade, minigames, celular, agentes/Git, comunicação), checklist de entrega (§12) e regra de manutenção (§13). Registra o contexto do processo: o dono cria **pelo celular, sem computador**; a parte que depende disso será revista quando houver computador.
+- Novo modelo `MODELO_PROJETO/docs/LICOES_DO_DONO.md`.
+- `AGENTS.md`, `PROMPT_MESTRE.md` (seção 0, item 11), `README.md` e `MODELO_PROJETO/AGENTS.md` (item 14) apontam para o módulo.
+- Compatibilidade: não altera portões, Contrato de Evidência, fluxo de tarefas nem acervo. Os PRs abertos da V4.6 (#9, #10, #11) seguem independentes.
+
 ## [4.5] — 2026-11-15 (DEC-015, proposta por PR; pendente de merge na main)
 
 **Motivo:** tornar a separação Drive × GitHub inequívoca para todos os jogos, a partir da DEC-015 aprovada no ARASHI VANGUARD (`dev`, `docs/DECISOES.md` e `docs/ACERVO_DRIVE.md`).
