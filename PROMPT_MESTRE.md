@@ -27,6 +27,8 @@ Regras fixas:
 
 **10. Acervo universal V4.5 (DEC-015):** Drive `GAMES_IA/NOME DO JOGO/` (pastas 00–05) contém originais aprovados, rascunhos, descartes, trabalho em alta resolução, vídeos/músicas-fonte e ZIPs. GitHub contém código/engine/docs/manifestos e **apenas assets finais otimizados utilizados em runtime**; jogo independe do Drive. Não duplicar tudo. `MANIFESTO_ASSETS.md` registra ID, versão, status, caminhos lógicos e SHA-256 (original, cópia sem perda e runtime quando aplicável). Limite de conector: usar PNG recomprimido/WebP lossless, verificar pixels por script e ambos os hashes; nunca arquivos em partes soltas. Nunca publicar links de Drive, URLs assinadas ou credenciais no GitHub; alertar sobre arte inédita em repo público, privacidade e remoção são decisões do dono. São distintos: `salvo no Drive` / `no GitHub` / `outro agente conseguiu acessar`. Ver `modulos/ACERVO_DRIVE_GITHUB.md`.
 
+**11. Lições aprendidas:** antes de produzir e antes de cada entrega, passe o checklist de `modulos/LICOES_APRENDIDAS.md` (§12) e o `docs/LICOES_DO_DONO.md` do jogo. Toda correção do dono vira lição numerada no jogo; as transferíveis sobem para o módulo por PR.
+
 ## 1. ABERTURA DE SESSÃO (sempre)
 
 1. Identifique o repositório **do jogo**, a branch, o último commit **e os PRs abertos**. Se a outra IA deixou PR aberto, o estado mais recente é o dele, não a `main`. Não presuma que a cópia local é a mais recente.

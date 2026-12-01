@@ -21,7 +21,7 @@ Conceito → decisão técnica → **Pacote de Aprovação Visual (Portão V)** 
 | Arquivo | Função |
 |---|---|
 | [PROMPT_MESTRE.md](PROMPT_MESTRE.md) | Método canônico (V4.5), nome estável |
-| [modulos/](modulos/) | Acervo Drive ↔ GitHub (pasta por jogo), modo jogo completo, pacote de aprovação visual, tarefas/revisão/testes/skills, escopo e orçamento, modelos e paralelismo, comunicação Claude↔Codex, playtest e qualidade, lançamento e retenção, arte/pixel art mobile, áudio, game feel, vídeo/trailer, comercial, skills externas, fontes |
+| [modulos/](modulos/) | Acervo Drive ↔ GitHub (pasta por jogo), modo jogo completo, pacote de aprovação visual, tarefas/revisão/testes/skills, escopo e orçamento, modelos e paralelismo, comunicação Claude↔Codex, playtest e qualidade, lançamento e retenção, arte/pixel art mobile, áudio, game feel, vídeo/trailer, comercial, skills externas, fontes, **lições aprendidas (checklist de entrega)** |
 | [AGENTS.md](AGENTS.md) | Regras canônicas para todos os agentes |
 | [CLAUDE.md](CLAUDE.md) | Fino: importa o AGENTS.md e traz só o específico do Claude |
 | [REGISTRO_DE_PROJETOS.md](REGISTRO_DE_PROJETOS.md) | Índice de repositórios de jogos |
