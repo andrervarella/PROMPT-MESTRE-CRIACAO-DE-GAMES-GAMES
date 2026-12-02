@@ -56,6 +56,7 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 20. **Personagem desligado/ausente não fala.** Se precisa falar, primeiro uma cena mostrando que ele acordou ou chegou. [PZ: o robô falava com o HUD em OFF; virou cena curta e engraçada dele acordando.]
 21. **Arma guardada aparece guardada** (nas costas, na cintura) e some quando está na mão. Sacar e guardar têm animação; sacar nunca atrasa o primeiro golpe (cancelável).
 22. **Todo personagem que fala tem retrato**, e cada retrato é de quem fala. [PZ: o operador de rádio usava o rosto do traidor.]
+72. **Objeto de cenário inteiro.** Nada aparece cortado ou com outro objeto atravessado na frente; conferir a ordem de desenho em captura. [PZ: empilhadeira com caixas sobrepostas parecia cortada ao meio.]
 
 ## 5. História e narrativa
 
@@ -68,6 +69,7 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 29. **Tutorial dentro da história**, falado por um personagem, avançando só quando o jogador faz a ação, com o botão real destacado. Dá para pular, e não se repete depois de concluído. Todos os comandos ficam também numa página "Golpes/Como jogar" no menu de pausa.
 30. **Cutscene sem fala sumindo:** conferir que o número de falas bate com o de quadros/tempos. [PZ: a última fala de um desfecho nunca aparecia por um "n": 7 com 8 falas.]
 31. **Cena longa = vários enquadramentos** (zoom, plano geral, close). Nada de 13 falas sobre uma imagem parada.
+65. **Fala = ação.** Se um personagem diz que vai fazer algo por um tempo (mexer num painel, hackear uma porta), ele fica lá fazendo até terminar; o "seguir o herói" fica suspenso. [PZ: o velho dizia que ia mexer no painel, mas seguia o Silas e "digitava no ar".]
 
 ## 6. Combate e chefes
 
@@ -77,6 +79,9 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 35. **Sem dano por contato** (salvo decisão explícita do dono para um chefe). Aviso legível antes de cada ataque. Tiro/laser não bloqueável, corpo a corpo bloqueável.
 36. **Inimigo comum não pode ser chato:** nada de voador que marca e atira sem parar. Ondas espaçadas, nunca dois nascendo no mesmo ponto.
 37. **Efeitos dos chefes realistas e na cor própria** de cada um, fiéis às folhas de poderes.
+66. **Nenhum golpe prende o jogador.** Agarrão, empurrão e knockback têm fim garantido (tempo máximo); o chefe não escorrega para fora da arena nem fica por cima do jogador. Um teste automático força o golpe e confere que o jogador volta a se mover. [PZ: a broca da Perfuratriz escorregava para a frente e travava o Silas.]
+67. **Aviso de impacto no acabamento do jogo.** Nada de círculo ou anel desenhado no chão. Natural (pedra, entulho) = sombra que cresce + poeira caindo; tecnológico (míssil, drone) = feixe de mira fino + linha de luz que pisca mais rápido. [PZ: anéis laranja "arcaicos" no chão.]
+68. **Animação sem cara de boneco.** Quadros suficientes por ação, antecipação, peso, transição suave entre estados, pés que não escorregam. Parte rígida girando não conta como animação. Conferir em sequência de quadros ou vídeo, nunca num print parado. [PZ: Baltazar na mina e no Refúgio.]
 
 ## 7. Furtividade (quando houver)
 
@@ -90,6 +95,7 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 42. Explicação antes (por que estamos aqui: "o espaço aéreo detecta objeto desconhecido") e menu "Como jogar".
 43. Botão de tiro, nada de tiro automático, se o dono pedir controle. Ondas menores e espaçadas. Anti-trava (dica após erros).
 44. Fim do minigame coerente com a cena seguinte (ver lição 26).
+69. **Erro tem consequência clara.** Em minigame de pilotagem: bater em obstáculo = explode e recomeça; tiro tira casco numa barra visível, com alarme de casco crítico. [PZ: pedido do dono na fase da nave.]
 
 ## 9. Celular (Android/navegador)
 
@@ -99,6 +105,8 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 48. Música abaixa sob a narração. Nada de som estridente.
 49. Vídeo no jogo web pesa (Godot web: só Ogg Theora). Vídeo só nos momentos-chave; o resto é imagem + câmera + voz.
 50. **Agente em nuvem não sente o jogo no aparelho.** Toda entrega diz o que só o dono pode confirmar (sensação, som, FPS reais).
+70. **Nenhum placeholder chega ao dono.** Textura faltando (quadrado azul, preto ou xadrez) é falha. Um teste automático falha se algum placeholder for desenhado, e a conferência é feita no build exportado (web), não só no editor. [PZ: os tanques e o núcleo da Perfuratriz V3 apareceram como retângulos azuis no celular.]
+71. **Abertura do estúdio na web:** "toque para começar" antes do vídeo do logo (o navegador só libera som e tela cheia depois de um toque). Vídeo do logo renderizado por script a partir da arte oficial (IA de vídeo deforma letras). Godot web só toca Ogg Theora; manter 16:9 sem esticar em tela larga. Usar ® só com registro concedido; sem registro, ™.
 
 ## 10. Agentes, Git e máquina
 
@@ -134,7 +142,11 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 [ ] Ninguém fala desligado/ausente; itens da história obtidos de verdade
 [ ] Chefe com brecha própria (medida); sem dano por contato; inimigos não chatos
 [ ] Hitbox e rastro batem com a arma no quadro de impacto
+[ ] Nenhum golpe prende o jogador (teste que força o golpe)
+[ ] Fala = ação (quem diz que faz algo, faz na tela até acabar)
+[ ] Avisos de impacto e animações no acabamento do jogo (animação conferida em sequência)
 [ ] Celular: pré-carregamento, draw calls medidas, controles limpos
+[ ] Nenhum placeholder no build exportado (checagem automática)
 [ ] Testes rodados de verdade (incluindo um sem atalhos do robô) + capturas OLHADAS
 [ ] Relatório diz o que NÃO foi testado (aparelho, som, sensação)
 ```

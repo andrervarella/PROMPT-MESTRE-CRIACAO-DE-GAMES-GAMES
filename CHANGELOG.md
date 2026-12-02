@@ -2,6 +2,13 @@
 
 Registra **mudanças aprovadas e publicadas** na metodologia universal. Não confundir com mudanças em jogos específicos.
 
+## [4.8] — 2026-12-01 (8 lições novas; proposta por PR)
+
+**Motivo:** o dono jogou o PROTOCOLO ZERO no celular em 01/12 e apontou erros novos (prints): arte provisória aparecendo, personagem que diz uma coisa e faz outra, golpe que trava o jogador, avisos de impacto "arcaicos", animação de "boneco", objeto de cenário cortado, minigame sem consequência para o erro. Pediu que os erros virassem regra.
+
+- `modulos/LICOES_APRENDIDAS.md`: lições 65–72 (fala = ação; nenhum golpe prende o jogador; aviso de impacto no acabamento; animação sem cara de boneco; erro com consequência clara; nenhum placeholder no build exportado; abertura do estúdio na web; objeto de cenário inteiro) e 4 itens novos no checklist (§12).
+- Compatibilidade: só acrescenta; nada muda nos portões, no fluxo de tarefas nem no acervo.
+
 ## [4.7] — 2026-12-01 (lições aprendidas; proposta por PR)
 
 **Motivo:** pedido do dono (01/12/2026): transformar os erros corrigidos na criação dos jogos em protocolo, para não repeti-los no mesmo jogo nem nos próximos. Evidência: `docs/40_LICOES_DO_DONO.md` (33 itens) e `docs/44_REVISAO_GERAL.md` (34 achados) do PROTOCOLO ZERO, mais o que os agentes aprenderam no processo (worktrees, testes, ferramentas de imagem).
