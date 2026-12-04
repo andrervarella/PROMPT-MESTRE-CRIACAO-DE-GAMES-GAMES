@@ -19,3 +19,7 @@ Arquivo compartilhado por todos os agentes (Codex, Claude Code e outros). Manten
 - **Lições aprendidas (erros que não se repetem):** antes de produzir e antes de entregar, conferir `modulos/LICOES_APRENDIDAS.md` (checklist §12) e o `docs/LICOES_DO_DONO.md` do jogo; toda correção do dono vira lição.
 - Skills externas são opcionais e exigem autorização para instalar: `modulos/SKILLS_EXTERNAS.md`.
 - Respostas e perguntas curtas; priorize produção verificável.
+
+## Sugestões opcionais de aprendizado
+
+Se a tarefa se beneficiar de uma ferramenta ou método adicional, consulte o [catálogo opcional do projeto](modulos/FERRAMENTAS_OPCIONAIS.md).
