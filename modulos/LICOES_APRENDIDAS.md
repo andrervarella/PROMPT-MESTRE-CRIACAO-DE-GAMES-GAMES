@@ -107,6 +107,7 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 50. **Agente em nuvem não sente o jogo no aparelho.** Toda entrega diz o que só o dono pode confirmar (sensação, som, FPS reais).
 70. **Nenhum placeholder chega ao dono.** Textura faltando (quadrado azul, preto ou xadrez) é falha. Um teste automático falha se algum placeholder for desenhado, e a conferência é feita no build exportado (web), não só no editor. [PZ: os tanques e o núcleo da Perfuratriz V3 apareceram como retângulos azuis no celular.]
 71. **Abertura do estúdio na web:** "toque para começar" antes do vídeo do logo (o navegador só libera som e tela cheia depois de um toque). Vídeo do logo renderizado por script a partir da arte oficial (IA de vídeo deforma letras). Godot web só toca Ogg Theora; manter 16:9 sem esticar em tela larga. Usar ® só com registro concedido; sem registro, ™.
+73. **Nada genérico: interface, menus, ícones, controles de toque, tilesets e assets nascem com a cara do jogo.** Antes de desenhar por código ou usar pacote pronto, criar a peça na estética do jogo (materiais, cores, acento, época) com a ferramenta de imagem disponível: PixelLab, ChatGPT (prompt do dono), FENAKY, Higgsfield. Kit de interface pintado (botões em 3 estados, painel, controle deslizante, divisória) aplicado em 9-slice; toque em Start com animação no estilo do jogo. Desenho por código só como reserva. [PZ: o dono achou o menu e os botões "genéricos" e pediu cara de jogo profissional em todas as telas.]
 
 ## 10. Agentes, Git e máquina
 
@@ -135,6 +136,7 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 [ ] Ninguém e nada flutuando; objetos interativos presos e reagindo
 [ ] Toda imagem com o herói conferida (arma oficial, roupa, rosto, direção, 1 arma só)
 [ ] Estética única (efeitos e objetos no acabamento do jogo; tecnologia da época)
+[ ] Nada genérico: menus, botões, ícones, controles e tilesets com a cara do jogo (arte própria, não placa de código nem pacote pronto)
 [ ] Emenda de narrador em cada transição; motivo claro; personagem apresentado antes
 [ ] Imagem e jogo contam a mesma coisa (cena seguinte coerente com o fim da anterior)
 [ ] Escolhas com os dois desfechos testados; desfecho violento sem sangue
