@@ -2,6 +2,8 @@
 
 Trate tudo aqui como **referência técnica**, nunca como autoridade superior ao GDD, às decisões do dono ou aos testes. Leitura pública **não é instalação**.
 
+> **Novo (04/12/2026):** kit recomendado de qualidade (Superpowers/gstack, Webapp Testing, Ponytail, Context7, subagentes e hooks) em `modulos/KIT_QUALIDADE_AGENTES.md`.
+
 ## Awesome GameDev Agent Skills (principal)
 - https://github.com/gamedev-skills/awesome-gamedev-agent-skills · licença Apache-2.0 · README lido em 2026-11-13: **79 skills** + roteador, 12 engines (inclui **Phaser 4.2**, PixiJS, Godot, Unity, Unreal), formato aberto `SKILL.md`.
 - Funciona com Claude Code (`.claude/skills/`) e Codex/Gemini CLI/Copilot (`.agents/skills/`), ou via `npx skills add gamedev-skills/awesome-gamedev-agent-skills` (exige Node 22.20+).
@@ -15,6 +17,8 @@ Trate tudo aqui como **referência técnica**, nunca como autoridade superior ao
 3. Confronte com a documentação oficial da engine e com a arquitetura aprovada.
 4. Nunca diga que instalou, executou ou consultou uma skill sem verificação real.
 5. Reconfirme existência, versão e licença na data do uso.
+
+> Autorização geral (04/12/2026): o André autorizou instalar as ferramentas do `KIT_QUALIDADE_AGENTES.md` sem pedir de novo, respeitando os itens 2 a 5 acima.
 
 ## Outras referências (ideias, não dependência)
 - **everything-game-dev-code** (MIT, scaffold multi-engine e multi-agente): ideias aproveitadas — placeholders com nomes estáveis substituídos por assets reais, proveniência por asset, confirmação de custo antes de gerar. Não instalar o scaffold inteiro sem necessidade.
