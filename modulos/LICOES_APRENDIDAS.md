@@ -48,6 +48,13 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
     O ChatGPT **não lê** imagens do GitHub nem pastas do Google Drive (testado, falhou). Não inclua a bainha nas referências quando quiser a arma desembainhada. [PZ: espada desenhada com bainha.]
 16. **Folha de sprites recebida:** cortar a grade, normalizar a escala pela altura da cabeça/corpo, alinhar os pés, remover fundo sem halo, não cortar a arma. Quadro "estranho" (ex.: de costas) pode servir: de costas no meio de um giro é o meio do giro. Versão com design diferente da oficial: guardar como `ALT_..._nao_usar`.
 17. **Estética única:** efeitos, luzes, feixes, poderes e objetos no mesmo acabamento do jogo. Tecnologia coerente com a época da história (cyberpunk atual ≠ fantasia/antigo). Efeito de código em pixel grosso sobre cenário pintado destoa.
+74. **Varredura de coerência é etapa obrigatória, não reação ao dono.** A cada lote de imagens ou cutscenes, e antes de cada link de teste, olhar em folha (miniaturas lado a lado) e conferir:
+    - quem está em cada veículo (quem pilota; nunca cabine vazia nem pessoa a mais);
+    - se o fundo combina com o lugar da fase (sem marco ou torre de outra facção);
+    - se o mesmo objeto (nave, torre, arma) tem o mesmo desenho em todas as cenas;
+    - roupa e arma da época, escala da arma, mascote com seus traços fixos.
+    Achou: corrige já com edição localizada (original vira `SUPERADA_*`) e avisa o dono numa linha. Não espera o dono achar. [PZ: cabine da nave vazia ou com um homem a mais pilotando, torre de outro bloco ao fundo do voo; o dono achou tudo jogando e disse que isso "tomou muito tempo nosso".]
+75. **Conferir antes de reportar incoerência.** Comparar com TODAS as cenas do mesmo objeto e separar erro de enquadramento (de frente só aparece o cabo da espada; close mostra o cabelo maior). Falso positivo também custa tempo do dono. [PZ: de 5 "incoerências" listadas, só 1 era real.]
 
 ## 4. Personagens, arma e equipamento
 
@@ -138,6 +145,7 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 [ ] Estética única (efeitos e objetos no acabamento do jogo; tecnologia da época)
 [ ] Nada genérico: menus, botões, ícones, controles e tilesets com a cara do jogo (arte própria, não placa de código nem pacote pronto)
 [ ] Emenda de narrador em cada transição; motivo claro; personagem apresentado antes
+[ ] Varredura de coerência feita em folha (veículo com quem pilota, fundo do lugar certo, mesmo objeto igual em todas as cenas); achados corrigidos e avisados
 [ ] Imagem e jogo contam a mesma coisa (cena seguinte coerente com o fim da anterior)
 [ ] Escolhas com os dois desfechos testados; desfecho violento sem sangue
 [ ] Todo falante com retrato próprio; falas = quadros
