@@ -2,6 +2,18 @@
 
 Leia quando for distribuir trabalho entre modelos ou agentes. Referência: seções 2 e 9 do `PROMPT_MESTRE.md`. Ordem de serviço e branches: `COMUNICACAO_CLAUDE_CODEX.md`.
 
+## Regra do dono para modelos de IA (10/12/2026) — vale para todos os jogos
+
+Prevalece sobre a tabela de níveis abaixo quando houver conflito.
+
+| Modelo | Quando usar |
+|---|---|
+| **Sonnet** | Todo trabalho simples e operacional em que haja certeza de bom resultado: testes, capturas, ajustes pequenos, telas simples, exportar, publicar o link de teste. Objetivo: economizar tokens. |
+| **Opus** | Programação complexa; problemas críticos ou que já se repetiram (ex.: escala de sprites, sensação de combate, sistemas novos); coordenação dos agentes; revisão final. Se o Sonnet errar ou a tarefa for crítica, ela passa para o Opus. |
+| **Fable** | Só quando a parte criativa realmente pedir: visual de personagem, chefe ou cenário novo, coreografia de golpes, falas e cenas importantes. Ajustes criativos pequenos ficam no Opus. |
+
+Tudo passa por revisão antes de entrar no jogo. Motivo: no PROTOCOLO ZERO, problemas críticos e repetidos (tamanho do personagem mudando nos golpes) não podem ficar com o modelo mais simples; o resto não precisa gastar o modelo mais caro.
+
 ## Divisão padrão de trabalho (definida pelo dono em 2026-11-14)
 
 Ponto de partida, não trava: qualquer IA pode sugerir outra divisão (motivo, 2 opções, recomendação).

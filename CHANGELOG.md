@@ -2,6 +2,15 @@
 
 Registra **mudanças aprovadas e publicadas** na metodologia universal. Não confundir com mudanças em jogos específicos.
 
+## [4.9] — 2026-12-10 (regra de modelos de IA do dono; proposta por PR)
+
+**Motivo:** o dono definiu (10/12/2026) como dividir o trabalho entre modelos em todos os jogos: Sonnet no simples e operacional (economia), Opus no complexo, crítico ou repetido e na revisão, Fable só quando o criativo realmente pedir. Evidência: no PROTOCOLO ZERO, a correção crítica do tamanho do personagem não devia ficar com o modelo mais simples.
+
+- `modulos/MODELOS_E_PARALELISMO.md`: seção nova no topo com a regra; prevalece sobre a tabela de níveis quando houver conflito.
+- `CLAUDE.md` e `AGENTS.md`: linha de modelos atualizada (antes: "criativo no Fable, execução no Sonnet, Opus não é padrão").
+- Mesma regra registrada nos repositórios PROTOCOLO-0-GAME (dev), ARASHI-VANGUARD-GAME (dev) e 8-segundos-GAME (main).
+- Compatibilidade: só troca a escolha de modelo; nada muda nos portões, no fluxo de tarefas nem no acervo.
+
 ## [4.8] — 2026-12-01 (8 lições novas; proposta por PR)
 
 **Motivo:** o dono jogou o PROTOCOLO ZERO no celular em 01/12 e apontou erros novos (prints): arte provisória aparecendo, personagem que diz uma coisa e faz outra, golpe que trava o jogador, avisos de impacto "arcaicos", animação de "boneco", objeto de cenário cortado, minigame sem consequência para o erro. Pediu que os erros virassem regra.
