@@ -19,3 +19,5 @@ Leia ao produzir ou integrar som. Referência: seção 8 do `PROMPT_MESTRE.md` e
 4. **Proveniência e licença** de cada arquivo no inventário (ferramenta, prompt, data). Nada de música/SFX de terceiros sem direito.
 5. Voz é opcional.
 6. Direção (clima, referências, lista de eventos) vem do nível CRIATIVO; geração e integração, conforme ferramentas **realmente disponíveis** (Contrato de Evidência). Estimativa de custo antes de gerar em lote com serviço pago.
+
+- **20/12/2026 — a IA não ouve:** trilha, efeito ou voz escolhidos pela IA são chute até o dono ouvir. Efeitos tocam com tom sorteado (±5–10%) e, quando houver, 2–3 versões: o mesmo som duas vezes soa falso.

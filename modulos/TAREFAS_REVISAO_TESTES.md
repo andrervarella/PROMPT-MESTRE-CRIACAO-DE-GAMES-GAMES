@@ -61,3 +61,5 @@ Objetivo: a IA trabalhar como alguém do time, que **segue regra, testa, documen
 - Quando algo deu trabalho e exigiu várias tentativas (ex.: gerar sprite no Pixel Lab, montar vídeo de devlog, acertar o áudio), ao terminar a IA propõe **registrar o jeito certo numa skill**: instruções curtas, exemplos e, se houver, scripts. Inclui as reclamações do dono ("som do jogo baixo", "não desenhar por código").
 - Onde guardar: skills do jogo em `.claude/skills/<nome>/SKILL.md` e cópia em `.agents/skills/<nome>/SKILL.md` (pasta lida por outros agentes; suporte do Codex a essa pasta **não verificado** — na dúvida, o `AGENTS.md` aponta para o arquivo). Skills úteis para todos os jogos sobem para este repositório central, em `skills/`, por PR.
 - Skill só entra com o "ok" do dono e depois de ter funcionado ao menos uma vez.
+
+- **20/12/2026 — teste de regressão por bug:** todo bug corrigido ganha um teste automático que impede ele de voltar, com uma linha anotando causa e solução; rodar todos antes de cada entrega.

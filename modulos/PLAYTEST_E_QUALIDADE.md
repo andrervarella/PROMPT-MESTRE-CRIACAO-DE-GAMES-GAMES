@@ -55,3 +55,5 @@ A IA entrega o **link jogável de teste** (versão/commit visível na tela) e **
 4. Enviar print/vídeo curto se algo estranho aparecer.
 
 Fontes: `FONTES.md`.
+
+- **20/12/2026 — a IA não joga:** robôs de teste servem para balanceamento e travamento; se está gostoso, decide o dono jogando no Android. Medir FPS no celular a cada marco. Quando a IA disser "pronto", conferir captura antes de afirmar.

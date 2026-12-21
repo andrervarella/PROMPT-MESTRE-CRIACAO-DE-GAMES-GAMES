@@ -20,3 +20,5 @@ Referências de mercado mudam. Segundo relatório de benchmarks de jogos mobile 
 
 
 > **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).
+
+- **20/12/2026 — não lançar "quando ficar pronto":** abrir a página na Steam meses antes (taxa US$ 100; capa, cápsulas, screenshots, trailer) e juntar lista de desejos (referência citada: 7–12 mil). Trailers e vídeos curtos apontam para a página.

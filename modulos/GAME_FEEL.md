@@ -29,3 +29,5 @@ Valores são heurísticas de blogs e práticas de indie dev, não regra científ
 
 
 > **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).
+
+- **20/12/2026 — camadas:** acerto = pisca branco + partículas na direção + som no quadro exato + empurrão/recuo + tremida com congelamento curto; recompensa = voa até onde fica guardada, brilha, conta; chefe = entrada em 7 passos. Detalhes em `aprendizados/APRENDIZADOS-GAME-DEV.md`.

@@ -11,4 +11,4 @@ As regras compartilhadas estão em `AGENTS.md` (importado acima). Aqui fica só 
 
 
 ## Aprendizados de game dev (ler antes de trabalhar)
-Antes de mexer neste jogo, ler `aprendizados/APRENDIZADOS-GAME-DEV.md` (recomendações de sensação de jogo, design, pixel art, chefes, recompensas, método com IA e venda, de 20/12/2026) e aplicar o que couber na etapa atual: um item por entrega, testado. Registrar no arquivo de decisões do jogo o que foi aplicado ou por que não.
+Antes de criar ou mexer em qualquer jogo, ler `aprendizados/APRENDIZADOS-GAME-DEV.md` (base de 20/12/2026) e `aprendizados/RECOMENDACOES-POR-GENERO.md` (o que priorizar por gênero). Cada repositório de jogo tem o seu `aprendizados/RECOMENDACOES-DESTE-JOGO.md`; jogo novo nasce com um, escrito a partir destes dois arquivos.

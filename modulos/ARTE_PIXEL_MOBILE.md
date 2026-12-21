@@ -37,3 +37,5 @@ Quando o cenário for muito longo, variado ou caro de gerar imagem por imagem:
 
 
 > **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).
+
+- **20/12/2026 — pixel sem borrão:** montar tudo em 1:1, ampliar só por número inteiro, filtro nearest, todos os sprites da tela com o mesmo tamanho de pixel (sem mixel). Idle vivo: cabeça desce, corpo segue 1 quadro depois, acessório por último.
