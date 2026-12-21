@@ -26,3 +26,6 @@ Use na prova do core loop (controle) e no vertical slice (polimento).
 - Efeitos não podem derrubar o FPS no aparelho-alvo.
 
 Valores são heurísticas de blogs e práticas de indie dev, não regra científica. Ver `FONTES.md`.
+
+
+> **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).

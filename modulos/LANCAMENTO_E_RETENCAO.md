@@ -17,3 +17,6 @@ Use antes de publicar um jogo (Portão 3). Referência: seção 11 do `PROMPT_ME
 3. % que **volta no dia seguinte**.
 
 Referências de mercado mudam. Segundo relatório de benchmarks de jogos mobile (GameAnalytics, via GameDev Reports), a retenção no dia 1 do quarto superior fica pouco acima de 30% e a do dia 7 mediana abaixo de 4%. **Dado não conferido por nós; use só como ordem de grandeza.** Para o primeiro jogo, compare consigo mesmo entre versões.
+
+
+> **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).

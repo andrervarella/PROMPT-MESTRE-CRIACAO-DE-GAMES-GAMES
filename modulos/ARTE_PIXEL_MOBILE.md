@@ -34,3 +34,6 @@ Quando o cenário for muito longo, variado ou caro de gerar imagem por imagem:
 - Área de toque de pelo menos 48 dp; respeitar *safe area*; orientação travada.
 - Elementos de HUD legíveis em tela pequena.
 - Teste no aparelho do dono (seção 10 do núcleo).
+
+
+> **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).

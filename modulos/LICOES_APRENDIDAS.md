@@ -144,3 +144,6 @@ As regras universais continuam valendo. Quando o dono tiver computador, a parte 
 - O jogo mantém seu `docs/LICOES_DO_DONO.md` (modelo em `MODELO_PROJETO/docs/LICOES_DO_DONO.md`): toda reclamação do dono vira item numerado, com data e frase dele.
 - Ao fim de cada marco, o coordenador sobe para cá, por PR, as lições transferíveis a outros jogos, com origem e evidência (seção 0 do `PROMPT_MESTRE.md`).
 - Lição que deixou de valer não é apagada: é marcada **SUPERADA** com o motivo.
+
+
+> **20/12/2026:** ver também `aprendizados/APRENDIZADOS-GAME-DEV.md` (40 vídeos do @devaiana.games filtrados para o nosso jeito de fazer jogo: sensação de jogo, recompensa, chefes, pixel art, método com IA, venda).
