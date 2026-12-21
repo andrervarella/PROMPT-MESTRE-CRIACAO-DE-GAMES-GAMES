@@ -19,3 +19,7 @@ Arquivo compartilhado por todos os agentes (Codex, Claude Code e outros). Manten
 - **Lições aprendidas (erros que não se repetem):** antes de produzir e antes de entregar, conferir `modulos/LICOES_APRENDIDAS.md` (checklist §12) e o `docs/LICOES_DO_DONO.md` do jogo; toda correção do dono vira lição.
 - Skills externas são opcionais e exigem autorização para instalar: `modulos/SKILLS_EXTERNAS.md`.
 - Respostas e perguntas curtas; priorize produção verificável.
+
+
+## Aprendizados de game dev (ler antes de trabalhar)
+Antes de mexer neste jogo, ler `aprendizados/APRENDIZADOS-GAME-DEV.md` (recomendações de sensação de jogo, design, pixel art, chefes, recompensas, método com IA e venda, de 20/12/2026) e aplicar o que couber na etapa atual: um item por entrega, testado. Registrar no arquivo de decisões do jogo o que foi aplicado ou por que não.
